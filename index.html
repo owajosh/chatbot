@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Chatbot</title>
+</head>
+<body class="bg-dark text-white">
+    <div class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-6">
+                <div class="card shadow-sm chat-card">
+                    <div class="card-header d-flex align-items-center">
+                        <i class="bi bi-robot fs-4 me-2"></i>
+                        <div>
+                            <h6 class="mb-0">My Chat Bot</h6>
+                            <small class="text-muted">Type a message — responsive & simple</small>
+                        </div>
+                        <div class="ms-auto">
+                            <button id="clear-btn" class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i> Clear
+                            </button>
+                        </div>
+                    </div>
+                    <div class="card-body p-0">
+                        <div id="messages" class="chat-messages p-3" style="height: 400px; overflow-y: auto;">
+                            <!-- Messages will be appended here -->
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white">
+                        <form id="chatform" class="d-flex gap-2 align-items-center" autocomplete="off">
+                            <input type="text" id="user-input" class="form-control" placeholder="Type your message..." required />
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-send-fill"></i>
+                            </button>
+                        </form>
+                        <div class="mt-2">
+                            <small class="text-muted">Press Enter to Send</small>
+                        </div>
+                    </div>
+                </div>
+                <!--quick action for mobile-->
+                <div class="d-sm-none mt-3 text-center small text-muted">
+                    Built with Bootstrap — mobile friendly.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>
